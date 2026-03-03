@@ -1,1 +1,0 @@
-# copyguard-bo
